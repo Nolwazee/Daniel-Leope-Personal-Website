@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Leope | Process & Industrial Engineer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Daniel Leope, a Process & Industrial Engineer specializing in automotive manufacturing, line balancing, process optimization, and Lean manufacturing.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Grid Effect -->
+    <div class="bg-grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>DANIEL LEOPE<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" id="nav-link-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-link-about">About</a>
+                <a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
+                <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+                <a href="#simulator" class="nav-link" id="nav-link-simulator">Line Simulator</a>
+                <a href="#references" class="nav-link" id="nav-link-references">References</a>
+                <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge animate-fade-in">
+                        <span class="badge-dot"></span> Process & Industrial Engineering Specialist
+                    </div>
+                    <h1 class="hero-title animate-slide-up">
+                        Optimizing <span class="gradient-text">Efficiency</span>, Eliminating <span class="gradient-text-alt">Waste</span>.
+                    </h1>
+                    <p class="hero-subtitle animate-slide-up-delayed">
+                        I design, streamline, and optimize high-volume automotive manufacturing operations. By bridging the gap between design requirements and floor execution, I drive continuous improvement that maximizes line efficiency and product quality.
+                    </p>
+                    
+                    <!-- Tech Rotator / Focus Area -->
+                    <div class="focus-rotator">
+                        <span class="rotator-label">Specializing in:</span>
+                        <div class="rotator-wrapper">
+                            <span class="rotator-text active" id="rotator-item-1">Automotive Wire Harness Assembly</span>
+                            <span class="rotator-text" id="rotator-item-2">PFMEA & Control Plan Risk Management</span>
+                            <span class="rotator-text" id="rotator-item-3">Time & Motion / Line Balancing</span>
+                            <span class="rotator-text" id="rotator-item-4">Lean Six Sigma & Poka-Yoke Systems</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions animate-fade-in-delayed">
+                        <a href="#contact" class="btn btn-primary" id="hero-cta-contact">
+                            <span class="btn-text">Get in Touch</span>
+                            <i class="fa-solid fa-arrow-right btn-icon"></i>
+                        </a>
+                        <a href="#simulator" class="btn btn-secondary" id="hero-cta-simulator">
+                            <span class="btn-text">Try Process Simulator</span>
+                            <i class="fa-solid fa-gears btn-icon"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image & Quick Stats -->
+                <div class="hero-graphic-container animate-fade-in-delayed">
+                    <div class="graphic-frame">
+                        <img src="daniel_profile_merged.png" alt="Daniel Leope Portrait" class="profile-image">
+                        <div class="profile-backing-grid"></div>
+                    </div>
+                    
+                    <!-- Quick Stat Cards -->
+                    <div class="stat-card stat-1 float-card">
+                        <div class="stat-icon-wrapper"><i class="fa-solid fa-chart-line"></i></div>
+                        <div>
+                            <span class="stat-value">+25%</span>
+                            <span class="stat-label">Line Efficiency</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card stat-2 float-card">
+                        <div class="stat-icon-wrapper"><i class="fa-solid fa-recycle"></i></div>
+                        <div>
+                            <span class="stat-value">-30%</span>
+                            <span class="stat-label">Operational Waste</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card stat-3 float-card">
+                        <div class="stat-icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div>
+                            <span class="stat-value">0</span>
+                            <span class="stat-label">Defect Policy (Poka-Yoke)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Overview</span>
+                    <h2 class="section-title">Professional Summary</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-content-grid">
+                    <div class="about-text-panel">
+                        <p class="about-lead">
+                            I am a results-oriented Process & Industrial Engineer with hands-on experience in high-volume automotive manufacturing environments. My career is defined by transforming complex design instructions into highly optimized shop floor routines.
+                        </p>
+                        <p>
+                            Throughout my career at industry leaders such as <strong>Hesto Harnesses</strong> and <strong>Adient PPC</strong>, I have specialized in mitigating process risks using <strong>PFMEAs</strong> and <strong>Control Plans</strong>, developing layout optimizations to enhance ergonomic compliance, and introducing robust problem-solving methodologies to eliminate recurring defects.
+                        </p>
+                        <p>
+                            I believe that true engineering excellence lies at the intersection of mathematical line balancing, standardized work practices, and continuous feedback from the manufacturing floor.
+                        </p>
+                        
+                        <div class="about-pillars">
+                            <div class="pillar-card">
+                                <div class="pillar-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                                <h4>SMED & Kanban</h4>
+                                <p>Drastically reducing changeover times and optimizing Work in Progress (WIP).</p>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-icon"><i class="fa-solid fa-clock"></i></div>
+                                <h4>Time & Motion</h4>
+                                <p>Capacity verification, standardizing cycles, and verifying Run-at-Rate metrics.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-metrics-panel">
+                        <div class="tech-card glass-panel">
+                            <h3>Core Focus Areas</h3>
+                            <ul class="focus-list">
+                                <li>
+                                    <div class="focus-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                    <div>
+                                        <strong>Change Coordination:</strong>
+                                        <span>Managing pre-assembly process and product revisions with zero downtime.</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="focus-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                                    <div>
+                                        <strong>Error-Proofing (Poka-Yoke):</strong>
+                                        <span>Designing fool-proof fixtures and systems to guarantee right-first-time quality.</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="focus-icon"><i class="fa-solid fa-route"></i></div>
+                                    <div>
+                                        <strong>Layout Optimization:</strong>
+                                        <span>Re-architecting production cell layouts for material flow efficiency and ergonomics.</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="focus-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                                    <div>
+                                        <strong>Statistical Process Control (SPC):</strong>
+                                        <span>Tracking critical process parameters to predict and prevent quality deviations.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Career History</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Timeline -->
+                <div class="timeline-container">
+                    
+                    <!-- Job 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Feb 2026 – Present</div>
+                        <div class="timeline-content glass-panel">
+                            <div class="job-header">
+                                <div>
+                                    <h3 class="job-title">Process Engineer</h3>
+                                    <h4 class="company-name">Hesto Harnesses <span class="location">| Stanger, KZN</span></h4>
+                                </div>
+                                <span class="job-tag current">Current Role</span>
+                            </div>
+                            <p class="job-summary">
+                                Lead and coordinate engineering changes and process risk analysis for automotive wire harness manufacturing. Supporting daily production quality and operational stability.
+                            </p>
+                            
+                            <button class="expand-btn" id="exp-btn-hesto" aria-expanded="false" aria-controls="exp-details-hesto">
+                                <span class="expand-text">Show Key Responsibilities</span>
+                                <i class="fa-solid fa-chevron-down expand-icon"></i>
+                            </button>
+
+                            <div class="job-details-expand" id="exp-details-hesto">
+                                <ul class="details-list">
+                                    <li>Manage and coordinate pre-assembly process and product changes, ensuring controlled implementation, documentation updates, risk assessment, and minimal disruption to production.</li>
+                                    <li>Ensure process documentation (PFMEA, Control Plans, SOPs) aligns with customer-specific requirements and automotive harness manufacturing standards.</li>
+                                    <li>Provide daily production and quality support to ensure stable operations, rapid issue resolution, and adherence to customer requirements.</li>
+                                    <li>Lead structured problem-solving activities using root cause analysis (5-Why, Fishbone) and statistical tools to eliminate recurring defects and inefficiencies.</li>
+                                    <li>Utilize Statistical Process Control (SPC) to monitor critical process parameters and maintain product quality within specification limits.</li>
+                                    <li>Implement Poka-Yoke (error-proofing) solutions to prevent defects and improve process reliability.</li>
+                                    <li>Support facilities development, tooling improvements, and layout optimization to enhance production efficiency and ergonomic compliance.</li>
+                                    <li>Contribute to continuous improvement initiatives aimed at reducing waste, improving line balancing, and optimizing resource utilization.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Apr 2022 – Jan 2026</div>
+                        <div class="timeline-content glass-panel">
+                            <div class="job-header">
+                                <div>
+                                    <h3 class="job-title">Industrial Engineer</h3>
+                                    <h4 class="company-name">Adient PPC <span class="location">| Port Elizabeth, Gqeberha</span></h4>
+                                </div>
+                                <span class="job-tag past">4 Years</span>
+                            </div>
+                            <p class="job-summary">
+                                Focused on plant layout optimization, cycle time standardization, workspace design, labor utilization, and cycle time reductions on production tooling.
+                            </p>
+                            
+                            <button class="expand-btn" id="exp-btn-adient" aria-expanded="false" aria-controls="exp-details-adient">
+                                <span class="expand-text">Show Key Responsibilities</span>
+                                <i class="fa-solid fa-chevron-down expand-icon"></i>
+                            </button>
+
+                            <div class="job-details-expand" id="exp-details-adient">
+                                <ul class="details-list">
+                                    <li>Conducting time and motion studies for capacity verification and project run-at-rate.</li>
+                                    <li>Design station layouts and workflows to optimize material movements and workstation efficiency.</li>
+                                    <li>Plan, coordinate, and execute the installation and commissioning of production systems.</li>
+                                    <li>Analyze complex designs required for development of new work procedures and standard operating guidelines.</li>
+                                    <li>Conduct assessment of current process layouts and workflows to identify opportunities for optimization, space utilization, and throughput.</li>
+                                    <li>Establish cycle time standardization for process verification in equipment before and after mechanical failure.</li>
+                                    <li>Optimize machine efficiency, cutting repetitive causes of equipment failure and reducing overall maintenance and repair costs.</li>
+                                    <li>Perform workforce planning and analysis of labor requirements, skills levels, and workload distribution to align staffing plans with production goals at minimal cost.</li>
+                                    <li>Conduct weld analysis to reduce weld defects, improve equipment welding precision, and eliminate part rework/scrap.</li>
+                                    <li>Implement Single-Minute Exchange of Die (SMED) methods to reduce tool and fixture changeover times.</li>
+                                    <li>Implement Kanban pull systems in production areas for managing work-in-progress sub-assemblies.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Mar 2021 – Mar 2022</div>
+                        <div class="timeline-content glass-panel">
+                            <div class="job-header">
+                                <div>
+                                    <h3 class="job-title">Internship (WIL) – Continuous Improvement</h3>
+                                    <h4 class="company-name">Transnet Port Terminal <span class="location">| Durban, KZN</span></h4>
+                                </div>
+                                <span class="job-tag past">1 Year</span>
+                            </div>
+                            <p class="job-summary">
+                                Assisted in logistic operations optimization, terminal turnaround strategies, and time studies to isolate supply chain bottlenecks.
+                            </p>
+                            
+                            <button class="expand-btn" id="exp-btn-transnet" aria-expanded="false" aria-controls="exp-details-transnet">
+                                <span class="expand-text">Show Key Responsibilities</span>
+                                <i class="fa-solid fa-chevron-down expand-icon"></i>
+                            </button>
+
+                            <div class="job-details-expand" id="exp-details-transnet">
+                                <ul class="details-list">
+                                    <li>Developed terminal turnaround strategies, analyzing dwelling times, and cost models (including equipment fuel and maintenance usage) and power usage metrics.</li>
+                                    <li>Automotive terminal KPI reviews for vessel loading and offloading cycles.</li>
+                                    <li>Conducted time and motion studies, analyzing historical data to implement effective methods for port process optimization.</li>
+                                    <li>Analyzed container deliveries by trucks to the stacking areas and vessels to optimize sequencing plans and yard storage space.</li>
+                                    <li>Observed congestion in holding/staging areas and designed solutions to remove bottlenecks, optimizing truck turnaround times.</li>
+                                    <li>Created operational process flowcharts and documented new client process requirements.</li>
+                                    <li>Monitoring utilization of resources.</li>
+                                    <li>Writing of SOP (Standard operating procedure).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Competencies</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-container glass-panel">
+                    <!-- Tabs Header -->
+                    <div class="skills-tabs">
+                        <button class="tab-btn active" id="tab-btn-methodologies" data-tab="methodologies">
+                            <i class="fa-solid fa-gears"></i> Methodologies & Lean Systems
+                        </button>
+                        <button class="tab-btn" id="tab-btn-tools" data-tab="tools">
+                            <i class="fa-solid fa-laptop-code"></i> Engineering Software & Tools
+                        </button>
+                    </div>
+
+                    <!-- Tabs Content -->
+                    <div class="tab-content active" id="tab-content-methodologies">
+                        <div class="skills-grid">
+                            <!-- Skill 1 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Time & Motion Studies</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="85%"></div>
+                                </div>
+                                <p class="skill-desc">Structuring standardized work cycles, bottleneck spotting, and capacity verification studies.</p>
+                            </div>
+
+                            <!-- Skill 2 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Problem Solving (5-Why, Fishbone)</span>
+                                    <span class="skill-val">65%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="65%"></div>
+                                </div>
+                                <p class="skill-desc">Leading root-cause investigations to systematically cure recurring assembly line errors.</p>
+                            </div>
+
+                            <!-- Skill 3 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Run At Rate Verification</span>
+                                    <span class="skill-val">50%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="50%"></div>
+                                </div>
+                                <p class="skill-desc">Verifying that suppliers or workstations can sustain design production rates under stress.</p>
+                            </div>
+
+                            <!-- Skill 4 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Project Management</span>
+                                    <span class="skill-val">50%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="50%"></div>
+                                </div>
+                                <p class="skill-desc">Organizing layout moves, line commissioning, and document releases (UCT PM certified).</p>
+                            </div>
+
+                            <!-- Skill 5 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Lean Six Sigma & SMED</span>
+                                    <span class="skill-val">40%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="40%"></div>
+                                </div>
+                                <p class="skill-desc">Minimizing waste, organizing Kanban pull systems, and shrinking tool changeover times.</p>
+                            </div>
+
+                            <!-- Skill 6 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Professional Communication</span>
+                                    <span class="skill-val">85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="85%"></div>
+                                </div>
+                                <p class="skill-desc">Bridging communication across corporate quality, design teams, and shop-floor operators.</p>
+                            </div>
+
+                            <!-- Skill 7 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Leadership Skills</span>
+                                    <span class="skill-val">80%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="80%"></div>
+                                </div>
+                                <p class="skill-desc">Leading operational shifts, training personnel, and coordinating multi-disciplinary change initiatives.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-content-tools">
+                        <div class="skills-grid">
+                            <!-- Tool 1 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AutoCAD</span>
+                                    <span class="skill-val">65%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="65%"></div>
+                                </div>
+                                <p class="skill-desc">Drafting shop-floor layout adjustments and mechanical station footprints.</p>
+                            </div>
+
+                            <!-- Tool 2 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MS Visio</span>
+                                    <span class="skill-val">70%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="70%"></div>
+                                </div>
+                                <p class="skill-desc">Designing macro-level process maps, material routing, and office layouts.</p>
+                            </div>
+
+                            <!-- Tool 3 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Shop ware</span>
+                                    <span class="skill-val">60%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="60%"></div>
+                                </div>
+                                <p class="skill-desc">Utilizing shop-floor tracking software for resource scheduling and progress analysis.</p>
+                            </div>
+
+                            <!-- Tool 4 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SolidWorks</span>
+                                    <span class="skill-val">40%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="40%"></div>
+                                </div>
+                                <p class="skill-desc">Modeling basic custom fixture modifications and mechanical brackets.</p>
+                            </div>
+
+                            <!-- Tool 5 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Syspro ERP</span>
+                                    <span class="skill-val">20%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="20%"></div>
+                                </div>
+                                <p class="skill-desc">Retrieving manufacturing bills of materials (BOMs) and tracking inventory lines.</p>
+                            </div>
+
+                            <!-- Tool 6 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MS Excel & Office Suite</span>
+                                    <span class="skill-val">80%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-bar-fill" style="width: 0%;" data-width="80%"></div>
+                                </div>
+                                <p class="skill-desc">Constructing capacity charts, macros for data analysis, and documentation logs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Mini Section Inside Competencies -->
+                <div class="education-container">
+                    <div class="education-header-inner">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h3>Education & Qualifications</h3>
+                    </div>
+                    <div class="education-grid">
+                        <div class="education-card glass-panel">
+                            <span class="edu-date">2024</span>
+                            <h4>Project Management Foundations</h4>
+                            <p class="edu-school">University of Cape Town (UCT)</p>
+                            <p class="edu-desc">Organizational Perspective online course focusing on project lifecycles, stakeholders, and scheduling.</p>
+                        </div>
+                        <div class="education-card glass-panel">
+                            <span class="edu-date">2022</span>
+                            <h4>National Diploma in Industrial Engineering</h4>
+                            <p class="edu-school">Tshwane University of Technology</p>
+                            <p class="edu-desc">Pretoria West Campus. Focused on operational analysis, facilities layout, work design, and production control.</p>
+                        </div>
+                        <div class="education-card glass-panel">
+                            <span class="edu-date">2015</span>
+                            <h4>National Senior Certificate (NSC)</h4>
+                            <p class="edu-school">Sidlasoke Secondary School</p>
+                            <p class="edu-desc">Graduated with Bachelor's admission pass.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Simulator Section (Wow Feature) -->
+        <section id="simulator" class="simulator-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Interactive Sandbox</span>
+                    <h2 class="section-title">Line Balancing & Cycle Time Simulator</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <p class="simulator-intro">
+                    An industrial engineer's primary goal is to minimize idle time and balance work instructions across workstations. Try optimizing this mock 4-station assembly line (Wire Harness Pre-Assembly) and see how it impacts throughput.
+                </p>
+
+                <div class="simulator-grid">
+                    <!-- Control and Graph Panel -->
+                    <div class="sim-display-panel glass-panel">
+                        <div class="sim-meta-display">
+                            <div class="sim-metric highlight">
+                                <span class="metric-value" id="sim-metric-takt">75s</span>
+                                <span class="metric-label">Line Takt Time (Bottleneck)</span>
+                            </div>
+                            <div class="sim-metric highlight-alt">
+                                <span class="metric-value" id="sim-metric-throughput">48</span>
+                                <span class="metric-label">Output (Units / Hour)</span>
+                            </div>
+                            <div class="sim-metric">
+                                <span class="metric-value" id="sim-metric-efficiency">66.7%</span>
+                                <span class="metric-label">Line Efficiency</span>
+                            </div>
+                        </div>
+
+                        <!-- Graphical Station Chart -->
+                        <div class="sim-chart-container">
+                            <div class="takt-limit-line" style="bottom: 75%;">
+                                <span class="takt-line-label">Takt Limit: <span id="takt-limit-val">75s</span></span>
+                            </div>
+                            
+                            <div class="stations-bar-chart">
+                                <!-- Station 1 -->
+                                <div class="chart-col">
+                                    <div class="bar-wrapper">
+                                        <div class="bar-fill" id="bar-station-1" style="height: 45%;"></div>
+                                        <span class="bar-value" id="bar-val-station-1">45s</span>
+                                    </div>
+                                    <span class="bar-label">Stn 1: Cut/Strip</span>
+                                </div>
+                                <!-- Station 2 -->
+                                <div class="chart-col">
+                                    <div class="bar-wrapper">
+                                        <div class="bar-fill bottleneck" id="bar-station-2" style="height: 75%;"></div>
+                                        <span class="bar-value" id="bar-val-station-2">75s</span>
+                                    </div>
+                                    <span class="bar-label">Stn 2: Connector</span>
+                                </div>
+                                <!-- Station 3 -->
+                                <div class="chart-col">
+                                    <div class="bar-wrapper">
+                                        <div class="bar-fill" id="bar-station-3" style="height: 40%;"></div>
+                                        <span class="bar-value" id="bar-val-station-3">40s</span>
+                                    </div>
+                                    <span class="bar-label">Stn 3: Heat Shrink</span>
+                                </div>
+                                <!-- Station 4 -->
+                                <div class="chart-col">
+                                    <div class="bar-wrapper">
+                                        <div class="bar-fill" id="bar-station-4" style="height: 30%;"></div>
+                                        <span class="bar-value" id="bar-val-station-4">30s</span>
+                                    </div>
+                                    <span class="bar-label">Stn 4: Continuity</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Slider & Optimization Actions -->
+                    <div class="sim-controls-panel glass-panel">
+                        <h3>Adjust Workstation Cycle Times</h3>
+                        
+                        <div class="sliders-container">
+                            <!-- Station 1 Slider -->
+                            <div class="slider-group">
+                                <label for="range-stn1">Station 1 (Wire Cutting): <span id="label-stn1">45s</span></label>
+                                <input type="range" id="range-stn1" min="20" max="100" value="45" class="sim-slider">
+                            </div>
+                            
+                            <!-- Station 2 Slider -->
+                            <div class="slider-group">
+                                <label for="range-stn2">Station 2 (Connector Insertion): <span id="label-stn2">75s</span></label>
+                                <input type="range" id="range-stn2" min="20" max="100" value="75" class="sim-slider">
+                            </div>
+                            
+                            <!-- Station 3 Slider -->
+                            <div class="slider-group">
+                                <label for="range-stn3">Station 3 (Sleeve Heat Shrink): <span id="label-stn3">40s</span></label>
+                                <input type="range" id="range-stn3" min="20" max="100" value="40" class="sim-slider">
+                            </div>
+                            
+                            <!-- Station 4 Slider -->
+                            <div class="slider-group">
+                                <label for="range-stn4">Station 4 (Continuity Test): <span id="label-stn4">30s</span></label>
+                                <input type="range" id="range-stn4" min="20" max="100" value="30" class="sim-slider">
+                            </div>
+                        </div>
+
+                        <div class="sim-actions-container">
+                            <h4>IE Methodologies Quick Actions</h4>
+                            <div class="action-buttons-grid">
+                                <button class="btn btn-sm btn-outline" id="btn-methodology-balance">
+                                    <i class="fa-solid fa-scale-balanced"></i> Balance Workload
+                                </button>
+                                <button class="btn btn-sm btn-outline" id="btn-methodology-smed">
+                                    <i class="fa-solid fa-bolt"></i> Apply SMED on Stn 2
+                                </button>
+                                <button class="btn btn-sm btn-outline" id="btn-methodology-poka">
+                                    <i class="fa-solid fa-shield-cat"></i> Poka-Yoke Fixture (Stn 2)
+                                </button>
+                                <button class="btn btn-sm btn-accent" id="btn-methodology-reset">
+                                    <i class="fa-solid fa-rotate-left"></i> Reset Defaults
+                                </button>
+                            </div>
+                            <div class="action-status-msg" id="sim-status-message">
+                                Manually adjust the sliders or click a method above to see efficiency changes.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- References Section -->
+        <section id="references" class="references-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Endorsement</span>
+                    <h2 class="section-title">Professional References</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="references-grid">
+                    <!-- Reference 1 -->
+                    <div class="reference-card glass-panel">
+                        <div class="ref-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <h4 class="ref-name">Mr. Pieter Muller</h4>
+                        <span class="ref-title">Process Development Manager</span>
+                        <span class="ref-company">Hesto Harnesses (Pty) Ltd</span>
+                        <div class="ref-contact">
+                            <span class="ref-phone-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                            <span class="ref-phone-val">072 230 6747</span>
+                        </div>
+                    </div>
+
+                    <!-- Reference 2 -->
+                    <div class="reference-card glass-panel">
+                        <div class="ref-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <h4 class="ref-name">Mr. Randal Borcherd</h4>
+                        <span class="ref-title">HR Skill & Development Trainer</span>
+                        <span class="ref-company">Adient PPC</span>
+                        <div class="ref-contact">
+                            <span class="ref-phone-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                            <span class="ref-phone-val">065 870 0799</span>
+                        </div>
+                    </div>
+
+                    <!-- Reference 3 -->
+                    <div class="reference-card glass-panel">
+                        <div class="ref-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <h4 class="ref-name">Ms. Faith Nomala</h4>
+                        <span class="ref-title">Production Manager BU1</span>
+                        <span class="ref-company">Adient PPC</span>
+                        <div class="ref-contact">
+                            <span class="ref-phone-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                            <span class="ref-phone-val">083 308 7701</span>
+                        </div>
+                    </div>
+
+                    <!-- Reference 4 -->
+                    <div class="reference-card glass-panel">
+                        <div class="ref-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <h4 class="ref-name">Mr. Alan Udaichund</h4>
+                        <span class="ref-title">Continuous Improvement Specialist</span>
+                        <span class="ref-company">Transnet Port Terminal</span>
+                        <div class="ref-contact">
+                            <span class="ref-phone-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                            <span class="ref-phone-val">083 412 8455</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-trigger">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact Information</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Personal Info Info-Block -->
+                    <div class="contact-info-panel glass-panel animate-slide-right">
+                        <h3>Connect Directly</h3>
+                        <p class="info-lead">Interested in optimization support, contracting, or full-time opportunities? Drop a line using the form or copy details below.</p>
+                        
+                        <div class="contact-details-list">
+                            <!-- Email -->
+                            <div class="contact-detail-card">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-info-text">
+                                    <span class="detail-label">Email Address</span>
+                                    <span class="detail-value">leopednl@gmail.com</span>
+                                </div>
+                                <button class="copy-btn" id="copy-btn-email" data-copy="leopednl@gmail.com" aria-label="Copy email address">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="contact-detail-card">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-info-text">
+                                    <span class="detail-label">Phone Number</span>
+                                    <span class="detail-value">0683343043</span>
+                                </div>
+                                <button class="copy-btn" id="copy-btn-phone" data-copy="0683343043" aria-label="Copy phone number">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <!-- Location -->
+                            <div class="contact-detail-card">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-info-text">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">South Africa</span>
+                                </div>
+                                <span class="location-badge">KZN / PE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel glass-panel animate-slide-left">
+                        <h3>Send A Message</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group floating-input-group">
+                                    <input type="text" id="contact-name" name="name" placeholder=" " required autocomplete="name">
+                                    <label for="contact-name">Your Name</label>
+                                    <span class="error-msg" id="err-contact-name">Please enter your name.</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group floating-input-group">
+                                    <input type="email" id="contact-email" name="email" placeholder=" " required autocomplete="email">
+                                    <label for="contact-email">Email Address</label>
+                                    <span class="error-msg" id="err-contact-email">Please enter a valid email address.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group floating-input-group">
+                                    <textarea id="contact-message" name="message" rows="5" placeholder=" " required></textarea>
+                                    <label for="contact-message">Message Details</label>
+                                    <span class="error-msg" id="err-contact-message">Please write a message.</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary form-submit-btn" id="contact-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <i class="fa-solid fa-paper-plane btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Daniel Leope. All Rights Reserved.</p>
+            <p class="footer-subtext">Process & Industrial Engineering Portfolio | Designed for Visual Excellence</p>
+        </div>
+    </footer>
+
+    <!-- Form Submission Overlay (Success modal) -->
+    <div class="success-overlay" id="success-overlay">
+        <div class="success-card glass-panel">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>Message Sent Successfully!</h2>
+            <p>Thank you for getting in touch, Daniel. I will respond to your message shortly.</p>
+            <button class="btn btn-primary" id="btn-close-success">Close</button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast-message">Copied to clipboard!</div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
